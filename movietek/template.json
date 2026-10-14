@@ -7,9 +7,9 @@
     "logo": "https://zyllio.com"
   },
   "url": "https://zyllio.app/apps/ef4b853bf5cd/index.html",
-  "description": "An simple movie playlist application.",
-  "longDescription": "MoviePlaylist allows users to create, share, and discover movie playlists. With personalized recommendations, social sharing features, and integration with popular streaming services, MoviePlaylist makes it easy to find and enjoy your favorite films.",
-  "language": "en",
+  "description": "Une application de listes de films.",
+  "longDescription": "MovieTek permet de créer, partager et découvrir des listes de films. Grâce à des recommandations personnalisées, des fonctions de partage social et une intégration aux services de streaming populaires, MovieTek facilite la découverte et le visionnage de vos films préférés.",
+  "language": "fr",
   "categories": [
     "entertainment",
     "social-networks"

@@ -7,9 +7,9 @@
     "email": "contact@zyllio.com",
     "logo": "https://zyllio.com"
   },
-  "description": "An empty MCP application template.",
-  "longDescription": "A blank application without a starter screen, intended for MCP-created applications.",
-  "language": "en",
+  "description": "Un modèle d'application MCP vierge.",
+  "longDescription": "Une application vierge sans écran de démarrage, destinée aux applications créées avec MCP.",
+  "language": "fr",
   "categories": [],
   "features": [],
   "integrations": [],

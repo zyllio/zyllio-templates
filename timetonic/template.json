@@ -7,9 +7,9 @@
     "email": "contact@zyllio.com",
     "logo": "https://zyllio.com"
   },
-  "description": "Create an application from your Timetonic database",
-  "longDescription": "Start from this template to magically get an application from your Timetonic database",
-  "language": "en",
+  "description": "Créez une application à partir de votre base de données Timetonic",
+  "longDescription": "Partez de ce modèle pour générer facilement une application à partir de votre base de données Timetonic.",
+  "language": "fr",
   "categories": [
     "productivity"    
   ],
