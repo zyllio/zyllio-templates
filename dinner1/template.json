@@ -7,9 +7,9 @@
     "email": "contact@zyllio.com",
     "logo": "https://zyllio.com"
   },
-  "description": "A seamless restaurant reservation application.",
-  "longDescription": "Dinner1 allows users to book tables at their favorite restaurants with ease. It offers real-time availability, personalized recommendations, and integration with popular calendars to ensure you never miss a reservation.",
-  "language": "en",
+  "description": "Une application fluide de réservation de restaurant.",
+  "longDescription": "Dinner1 permet aux utilisateurs de réserver facilement une table dans leurs restaurants préférés. Elle propose les disponibilités en temps réel, des recommandations personnalisées et une intégration aux calendriers populaires pour vous assurer de ne jamais manquer une réservation.",
+  "language": "fr",
   "categories": [
     "food",
     "productivity",
