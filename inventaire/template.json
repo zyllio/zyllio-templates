@@ -11,15 +11,13 @@
   "longDescription": "Cette application permet de centraliser et de simplifier la gestion des stocks de pièces détachées tout en offrant une fonctionnalité de chat intégrée pour améliorer la communication en temps réel entre les utilisateurs.",
   "language": "fr",
   "categories": [
-    "logistics",
-    "inventory management",
-    "business tools"
+    "business",
+    "tools"
   ],
   "features": [
     "authentication",
     "catalog",
-    "real-time stock",
-    "team collaboration",
+    "community",
     "chat"  
   ],
   "integrations": [],

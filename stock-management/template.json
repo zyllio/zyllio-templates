@@ -11,15 +11,13 @@
   "longDescription": "",
   "language": "fr",
   "categories": [
-    "logistics",
-    "inventory management",
-    "business tools"
+    "business",
+    "tools"
   ],
   "features": [
     "authentication",
     "catalog",
-    "real-time stock",
-    "team collaboration",
+    "community",
     "chat"
   ],
   "integrations": [],
