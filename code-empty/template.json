@@ -1,0 +1,17 @@
+{
+  "id": "code-empty",
+  "name": "Code empty",
+  "url": "",
+  "owner": {
+    "name": "Zyllio team",
+    "email": "contact@zyllio.com",
+    "logo": "https://zyllio.com"
+  },
+  "description": "Un modèle d’application sur mesure vierge.",
+  "longDescription": "Une application sur mesure avec une page Accueil d’exemple, destinée aux applications dont les pages sont codées par l’IA.",
+  "language": "fr",
+  "categories": [],
+  "features": [],
+  "integrations": [],
+  "screenshots": []
+}

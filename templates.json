@@ -11,6 +11,11 @@
       "hidden": true
     },
     {
+      "id": "code-empty",
+      "name": "Code empty",
+      "hidden": true
+    },
+    {
       "id": "dinner1",
       "name": "Dinner1"
     },
